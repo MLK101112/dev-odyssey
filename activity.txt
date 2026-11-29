@@ -1,1 +1,1 @@
-Last updated: 2026-11-29 21:25:37 UTC | Session: Night Research & Practice (10:00 PM IST) | Track: [DevOps & Infrastructure] Docker Multi-Stage Builds, Layer Caching, and Distroless Images
+Last updated: 2026-11-29 22:46:35 UTC | Session: Night Research & Practice (10:00 PM IST) | Track: [DevOps & Infrastructure] Cloud-Native Service Mesh Architecture with Istio & Envoy Proxy
