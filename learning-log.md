@@ -5924,3 +5924,18 @@
 - Outlined actionable next steps for the upcoming technical milestone.
 
 > *Session completed at 04:05:20 UTC*
+
+---
+
+### 📌 2026-12-01 — Morning Study Session (10:00 AM IST)
+
+- **Domain Track:** `AI & Machine Learning`
+- **Primary Focus:** **Fine-tuning Large Language Models with LoRA and QLoRA**
+
+#### Key Milestones & Takeaways
+- Configured environment configurations and automated integration workflows.
+- Conducted profiling session to identify memory leaks and I/O bottlenecks.
+- Documented key findings, architecture decision records (ADR), and migration steps.
+- Structured reproducible example repository with step-by-step verification commands.
+
+> *Session completed at 07:08:27 UTC*
