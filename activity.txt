@@ -1,1 +1,1 @@
-Last updated: 2026-12-02 11:56:59 UTC | Session: Morning Study Session (10:00 AM IST) | Track: [DevOps & Infrastructure] Prometheus Metrics Exporters, Alertmanager & Grafana Dashboarding
+Last updated: 2026-12-02 13:59:50 UTC | Session: Afternoon Coding Sprint (02:00 PM IST) | Track: [System Design & Algorithms] Advanced Graph Theory: Strongly Connected Components (Tarjan's/Kosaraju's)
