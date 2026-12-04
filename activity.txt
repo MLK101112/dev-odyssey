@@ -1,1 +1,1 @@
-Last updated: 2026-12-04 05:25:56 UTC | Session: Night Deep-Dive (03:30 AM IST) | Track: [System Design & Algorithms] LSM-Tree Storage Engines vs B+ Trees in Modern Key-Value Stores
+Last updated: 2026-12-04 17:11:15 UTC | Session: Evening Review & Build (07:00 PM IST) | Track: [DevOps & Infrastructure] Chaos Engineering & Automated Fault Injection in Staging Environments
