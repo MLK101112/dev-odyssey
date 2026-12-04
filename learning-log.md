@@ -6059,3 +6059,18 @@
 - Benchmarked performance metrics against baseline implementations.
 
 > *Session completed at 18:20:26 UTC*
+
+---
+
+### 📌 2026-12-04 — Night Deep-Dive (03:30 AM IST)
+
+- **Domain Track:** `System Design & Algorithms`
+- **Primary Focus:** **LSM-Tree Storage Engines vs B+ Trees in Modern Key-Value Stores**
+
+#### Key Milestones & Takeaways
+- Completed hands-on coding drills exploring multi-threaded and asynchronous patterns.
+- Validated schema migrations and backward compatibility across versions.
+- Optimized algorithmic efficiency from O(N^2) to O(N log N) using tailored data structures.
+- Compiled summary takeaways and curated reference resources for future reference.
+
+> *Session completed at 05:25:56 UTC*
