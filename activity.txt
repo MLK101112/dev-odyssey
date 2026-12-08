@@ -1,1 +1,1 @@
-Last updated: 2026-12-08 03:07:18 UTC | Session: Night Deep-Dive (03:30 AM IST) | Track: [DevOps & Infrastructure] Cloud-Native Service Mesh Architecture with Istio & Envoy Proxy
+Last updated: 2026-12-08 05:16:39 UTC | Session: Night Deep-Dive (03:30 AM IST) | Track: [System Design & Algorithms] Lock-Free Concurrency & Atomic Operations in Multi-Threaded Systems
