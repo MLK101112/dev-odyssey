@@ -1,1 +1,1 @@
-Last updated: 2026-12-08 20:39:15 UTC | Session: Evening Review & Build (07:00 PM IST) | Track: [System Design & Algorithms] Segment Trees with Lazy Propagation & Range Query Optimizations
+Last updated: 2026-12-09 00:15:56 UTC | Session: Night Deep-Dive (03:30 AM IST) | Track: [System Design & Algorithms] Advanced Graph Theory: Strongly Connected Components (Tarjan's/Kosaraju's)
