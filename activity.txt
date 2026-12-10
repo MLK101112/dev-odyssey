@@ -1,1 +1,1 @@
-Last updated: 2026-12-09 23:33:30 UTC | Session: Night Research & Practice (10:00 PM IST) | Track: [AI & Machine Learning] Fine-tuning Large Language Models with LoRA and QLoRA
+Last updated: 2026-12-10 04:27:04 UTC | Session: Night Deep-Dive (03:30 AM IST) | Track: [Full-Stack & Cloud Architecture] Distributed Caching Strategies with Redis & Cache Invalidation Patterns
