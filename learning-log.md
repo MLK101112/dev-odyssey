@@ -6464,3 +6464,18 @@
 - Refactored legacy modules for reduced time complexity and cleaner separation of concerns.
 
 > *Session completed at 06:44:49 UTC*
+
+---
+
+### 📌 2026-12-11 — Morning Study Session (10:00 AM IST)
+
+- **Domain Track:** `System Design & Algorithms`
+- **Primary Focus:** **LSM-Tree Storage Engines vs B+ Trees in Modern Key-Value Stores**
+
+#### Key Milestones & Takeaways
+- Completed hands-on coding drills exploring multi-threaded and asynchronous patterns.
+- Validated schema migrations and backward compatibility across versions.
+- Optimized algorithmic efficiency from O(N^2) to O(N log N) using tailored data structures.
+- Compiled summary takeaways and curated reference resources for future reference.
+
+> *Session completed at 08:08:24 UTC*
