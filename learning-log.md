@@ -6554,3 +6554,18 @@
 - Benchmarked performance metrics against baseline implementations.
 
 > *Session completed at 19:55:45 UTC*
+
+---
+
+### 📌 2026-12-13 — Night Deep-Dive (03:30 AM IST)
+
+- **Domain Track:** `System Design & Algorithms`
+- **Primary Focus:** **Distributed Rate Limiting Algorithms (Token Bucket & Leaky Bucket)**
+
+#### Key Milestones & Takeaways
+- Configured environment configurations and automated integration workflows.
+- Conducted profiling session to identify memory leaks and I/O bottlenecks.
+- Documented key findings, architecture decision records (ADR), and migration steps.
+- Structured reproducible example repository with step-by-step verification commands.
+
+> *Session completed at 00:19:24 UTC*
