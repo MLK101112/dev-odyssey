@@ -1,1 +1,1 @@
-Last updated: 2026-12-13 23:56:19 UTC | Session: Night Research & Practice (10:00 PM IST) | Track: [AI & Machine Learning] Convolutional Neural Networks & Computer Vision Feature Extractors
+Last updated: 2026-12-14 04:31:17 UTC | Session: Night Deep-Dive (03:30 AM IST) | Track: [Full-Stack & Cloud Architecture] GraphQL Schema Federation & Apollo Gateway Integration
