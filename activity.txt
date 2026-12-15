@@ -1,1 +1,1 @@
-Last updated: 2026-12-15 10:57:04 UTC | Session: Morning Study Session (10:00 AM IST) | Track: [System Design & Algorithms] Distributed Rate Limiting Algorithms (Token Bucket & Leaky Bucket)
+Last updated: 2026-12-15 12:53:45 UTC | Session: Afternoon Coding Sprint (02:00 PM IST) | Track: [AI & Machine Learning] PyTorch Custom Autograd Functions & GPU Memory Optimization
