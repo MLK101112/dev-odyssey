@@ -1,1 +1,1 @@
-Last updated: 2026-12-15 05:24:07 UTC | Session: Night Deep-Dive (03:30 AM IST) | Track: [DevOps & Infrastructure] Docker Multi-Stage Builds, Layer Caching, and Distroless Images
+Last updated: 2026-12-15 10:57:04 UTC | Session: Morning Study Session (10:00 AM IST) | Track: [System Design & Algorithms] Distributed Rate Limiting Algorithms (Token Bucket & Leaky Bucket)
