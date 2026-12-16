@@ -1,1 +1,1 @@
-Last updated: 2026-12-16 03:49:15 UTC | Session: Night Deep-Dive (03:30 AM IST) | Track: [DevOps & Infrastructure] Cloud-Native Service Mesh Architecture with Istio & Envoy Proxy
+Last updated: 2026-12-16 06:44:37 UTC | Session: Morning Study Session (10:00 AM IST) | Track: [System Design & Algorithms] Distributed Consensus Algorithms (Raft & Paxos Mechanics)
