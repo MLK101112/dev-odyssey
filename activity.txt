@@ -1,1 +1,1 @@
-Last updated: 2026-12-19 10:13:31 UTC | Session: Morning Study Session (10:00 AM IST) | Track: [System Design & Algorithms] Advanced Graph Theory: Strongly Connected Components (Tarjan's/Kosaraju's)
+Last updated: 2026-12-19 14:24:56 UTC | Session: Afternoon Coding Sprint (02:00 PM IST) | Track: [AI & Machine Learning] Deep Reinforcement Learning & Policy Gradient Methods
