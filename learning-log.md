@@ -7019,3 +7019,18 @@
 - Structured reproducible example repository with step-by-step verification commands.
 
 > *Session completed at 19:55:09 UTC*
+
+---
+
+### 📌 2026-12-20 — Morning Study Session (10:00 AM IST)
+
+- **Domain Track:** `AI & Machine Learning`
+- **Primary Focus:** **Fine-tuning Large Language Models with LoRA and QLoRA**
+
+#### Key Milestones & Takeaways
+- Evaluated tradeoffs between consistency, availability, and partition tolerance.
+- Constructed end-to-end integration test harness simulating network partitions.
+- Cleaned up redundant dependencies, tightened type annotations, and formatted codebase.
+- Outlined actionable next steps for the upcoming technical milestone.
+
+> *Session completed at 10:17:34 UTC*

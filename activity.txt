@@ -1,1 +1,1 @@
-Last updated: 2026-12-19 19:55:09 UTC | Session: Evening Review & Build (07:00 PM IST) | Track: [Full-Stack & Cloud Architecture] GraphQL Schema Federation & Apollo Gateway Integration
+Last updated: 2026-12-20 10:17:34 UTC | Session: Morning Study Session (10:00 AM IST) | Track: [AI & Machine Learning] Fine-tuning Large Language Models with LoRA and QLoRA
