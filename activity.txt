@@ -1,1 +1,1 @@
-Last updated: 2026-12-22 11:54:39 UTC | Session: Morning Study Session (10:00 AM IST) | Track: [DevOps & Infrastructure] Chaos Engineering & Automated Fault Injection in Staging Environments
+Last updated: 2026-12-22 15:59:14 UTC | Session: Afternoon Coding Sprint (02:00 PM IST) | Track: [System Design & Algorithms] LSM-Tree Storage Engines vs B+ Trees in Modern Key-Value Stores
