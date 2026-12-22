@@ -7139,3 +7139,18 @@
 - Compiled summary takeaways and curated reference resources for future reference.
 
 > *Session completed at 23:10:10 UTC*
+
+---
+
+### 📌 2026-12-22 — Morning Study Session (10:00 AM IST)
+
+- **Domain Track:** `DevOps & Infrastructure`
+- **Primary Focus:** **Chaos Engineering & Automated Fault Injection in Staging Environments**
+
+#### Key Milestones & Takeaways
+- Configured environment configurations and automated integration workflows.
+- Conducted profiling session to identify memory leaks and I/O bottlenecks.
+- Documented key findings, architecture decision records (ADR), and migration steps.
+- Structured reproducible example repository with step-by-step verification commands.
+
+> *Session completed at 11:54:39 UTC*
