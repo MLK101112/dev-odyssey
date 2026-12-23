@@ -1,1 +1,1 @@
-Last updated: 2026-12-23 11:42:52 UTC | Session: Morning Study Session (10:00 AM IST) | Track: [System Design & Algorithms] Consistent Hashing & Dynamic Node Ring Rebalancing
+Last updated: 2026-12-23 15:53:48 UTC | Session: Afternoon Coding Sprint (02:00 PM IST) | Track: [AI & Machine Learning] Graph Neural Networks (GNNs) for Relational Data Modeling
