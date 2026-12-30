@@ -1,1 +1,1 @@
-Last updated: 2026-12-30 12:05:44 UTC | Session: Afternoon Coding Sprint (02:00 PM IST) | Track: [System Design & Algorithms] Distributed Consensus Algorithms (Raft & Paxos Mechanics)
+Last updated: 2026-12-30 16:19:31 UTC | Session: Afternoon Coding Sprint (02:00 PM IST) | Track: [AI & Machine Learning] Diffusion Models & Latent Space Generative Representations
