@@ -1,1 +1,1 @@
-Last updated: 2026-12-31 22:00:53 UTC | Session: Night Research & Practice (10:00 PM IST) | Track: [DevOps & Infrastructure] Cloud-Native Service Mesh Architecture with Istio & Envoy Proxy
+Last updated: 2027-01-01 13:02:12 UTC | Session: Afternoon Coding Sprint (02:00 PM IST) | Track: [AI & Machine Learning] Graph Neural Networks (GNNs) for Relational Data Modeling
