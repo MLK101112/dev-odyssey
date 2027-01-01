@@ -1,1 +1,1 @@
-Last updated: 2027-01-01 13:02:12 UTC | Session: Afternoon Coding Sprint (02:00 PM IST) | Track: [AI & Machine Learning] Graph Neural Networks (GNNs) for Relational Data Modeling
+Last updated: 2027-01-01 16:50:05 UTC | Session: Afternoon Coding Sprint (02:00 PM IST) | Track: [Full-Stack & Cloud Architecture] Zero-Trust Cloud Security, IAM Least Privilege, and OAuth2/OIDC
